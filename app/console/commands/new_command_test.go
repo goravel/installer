@@ -445,11 +445,11 @@ func (s *NewCommandTestSuite) TestReplaceModule() {
 			name:   "keeps line endings and long lines",
 			module: "github.com/me/app",
 			files: map[string]string{
-				"go.mod":  "module goravel\r\n\r\ngo 1.25.0\r\n",
+				"go.mod":  "module goravel\r\n\r\ngo 1.26.0\r\n",
 				"main.go": "package main\r\nimport \"goravel/app\"\r\n" + longLine + "\r\n",
 			},
 			expected: map[string]string{
-				"go.mod":  "module github.com/me/app\r\n\r\ngo 1.25.0\r\n",
+				"go.mod":  "module github.com/me/app\r\n\r\ngo 1.26.0\r\n",
 				"main.go": "package main\r\nimport \"github.com/me/app/app\"\r\n" + longLine + "\r\n",
 			},
 		},
