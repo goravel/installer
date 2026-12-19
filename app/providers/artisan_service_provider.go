@@ -61,7 +61,7 @@ func NewApplication() contractsconsole.Artisan {
 	useArtisan := false
 
 	return &Application{
-		Application: console.NewApplication(name, usage, usageText, version, useArtisan),
+		Application: console.NewApplication(name, usage, usageText, version, useArtisan, map[string][]contractsconsole.CommandHook{}),
 		name:        name,
 		usage:       usage,
 		usageText:   usageText,
