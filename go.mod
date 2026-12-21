@@ -3,7 +3,7 @@ module github.com/goravel/installer
 go 1.26.0
 
 require (
-	github.com/goravel/framework v1.18.1-0.20261216080656-c04aa0fac677
+	github.com/goravel/framework v1.19.0
 	github.com/stretchr/testify v1.12.1
 )
 
