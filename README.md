@@ -43,45 +43,6 @@ goravel new blog --force
 goravel new blog --dev
 ```
 
-## Skills
-
-```bash
-# List available Goravel agent skills
-goravel skill:list
-
-# List available Goravel agent skills with descriptions
-goravel skill:list --detail
-
-# Install all Goravel agent skills for OpenCode
-# Destination (first match): $OPENCODE_CONFIG_DIR/skills, $XDG_CONFIG_HOME/opencode/skills,
-#                            ~/.config/opencode/skills
-goravel skill:install
-
-# Install all Goravel agent skills to a custom folder
-goravel skill:install --path ~/goravel-skills
-
-# Install specific skills
-goravel skill:install goravel-testing goravel-planning
-
-# Overwrite existing skills
-goravel skill:install --force goravel-testing
-```
-
-## Agents
-
-```bash
-# Install all Goravel agents (including subagents) for OpenCode
-# Destination (first match): $OPENCODE_CONFIG_DIR/agents, $XDG_CONFIG_HOME/opencode/agents,
-#                            ~/.config/opencode/agents
-goravel agent:install
-
-# Install to a custom folder
-goravel agent:install --path ~/goravel-agents
-
-# Overwrite existing agents
-goravel agent:install --force
-```
-
 ## Upgrade
 
 ```bash
